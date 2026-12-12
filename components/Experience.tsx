@@ -65,6 +65,10 @@ const MY_EXPERIENCE: ExperienceItem[] = [
           Working on a team that enables prospects to experience the full demo
           flow of Constructor services.
         </span>
+        <span>
+          Implementing AI-assisted automation that reduces manual workload and
+          scales up team efficiency.
+        </span>
       </>
     ),
     technologies: [
@@ -83,7 +87,9 @@ const MY_EXPERIENCE: ExperienceItem[] = [
       <>
         <span>
           Building the UI for an AI agent platform, focused on fast workflows,
-          design consistency, and product polish.
+          design consistency, and product polish. Developing and maintaining a
+          design system that's used by multiple teams. Implementing AI-assisted
+          workflows to improve engineers' efficiency.
         </span>
 
         <span>
